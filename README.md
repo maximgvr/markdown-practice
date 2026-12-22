@@ -18,8 +18,8 @@ otherwise it can be **tiresome**.
 |[tools](docs/tools.md)|tools I'd recommend using|✅|
 
 --- 
-
-> “Focus on what you can control, let go of what you cannot, because whatever you give your attention to grows.”  
+<br>
+>“Focus on what you can control, let go of what you cannot, because whatever you give your attention to grows.”  
 ~Maxim
 
 
