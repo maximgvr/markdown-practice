@@ -6,16 +6,16 @@ otherwise it can be **tiresome**.
 
 ## The almighty table of contents
 - [Introduction](#my-giga-fantastic-documentation)
-- [Documentation](#my-giga-fantastic-documentation)
+- [Documentation](#documentation)
 
 
 ## Documentation
 
-|Page|What's inside|Status 
+|Page|What's inside|Status|
 |---|---|---|
-|[cheatsheet](docs/cheatsheet.md)|quick reference guide|incomplete|
-|[learning-log](docs/learning-log.md)|technical discoveries, debugging breakthroughs, and architectural decisions|incomplete|
-|[tools](docs/tools.md)|documenting the external software, CLI utilities, developer environments, or companion apps associated with the project|incomplete|
+|[cheatsheet](docs/cheatsheet.md)|quick reference guide|✅|
+|[learning-log](docs/learning-log.md)|technical discoveries, debugging breakthroughs, and architectural decisions|✅|
+|[tools](docs/tools.md)|tools I'd recommend using|✅|
 
 --- 
 
