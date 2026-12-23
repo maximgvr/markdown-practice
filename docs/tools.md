@@ -31,7 +31,7 @@ What I *do* rely on inside the terminal:
 ## Tools I want to try
 * [x] Excalidraw 
 * [x] Ninite
-* [] Compiler Explorer 
-* [] Excalidraw 
-* [] Excalidraw 
+* [ ] Compiler Explorer 
+* [ ] Excalidraw 
+* [ ] Excalidraw 
 
